@@ -12,10 +12,7 @@
     Incremental graph optimization research for PPP convergence.
   - [ICE](https://github.com/wvu-navLab/ICE)
     Incremental covariance estimation for robust localization and navigation.
-  - [astrointegrator](https://github.com/watsonryan/astrointegrator)
-    Orbit propagation and integration tooling for astrodynamics workflows.
-  - [astroforces](https://github.com/watsonryan/astroforces)
-    Force-model library for high-fidelity orbital dynamics.
+
 
   ## Connect
   - [LinkedIn](https://www.linkedin.com/in/ryanmwatson/)
