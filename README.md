@@ -1,19 +1,11 @@
   # Ryan Watson
 
-  Navigation engineer.
+  Engineer.
 
   ## What I Work On
-  - Robust GNSS estimation, factor-graph methods, PPP, Astrodynamics
-
-  ## Featured Projects
-  - [RobustGNSS](https://github.com/wvu-navLab/RobustGNSS)
-    Robust GNSS processing and estimation tools using modern graph-based methods.
-  - [PPP-BayesTree](https://github.com/wvu-navLab/PPP-BayesTree)
-    Incremental graph optimization research for PPP convergence.
-  - [ICE](https://github.com/wvu-navLab/ICE)
-    Incremental covariance estimation for robust localization and navigation.
-
+  - Robust state estimation, Astrodynamics, Mission Design & Navigation
 
   ## Connect
   - [LinkedIn](https://www.linkedin.com/in/ryanmwatson/)
+  - [Scholar](https://scholar.google.com/citations?user=u989h-YAAAAJ&hl=en)
   - Email: `rwatso12@gmail.com`
